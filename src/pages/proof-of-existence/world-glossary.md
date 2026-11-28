@@ -11,7 +11,7 @@ collectionName: 'proofOfExistence'
 
 **Iyiria:** The country where Acacius Duval resides. It is located at the eastern end of the continent, and is connected to the mainland by a thin isthmus. A constitutional monarchy that has been missing its head for over a century, with deep ties to the Great Dragon that once descended upon the country and saved it. The throne has been cursed by the Great Dragon in the aftermath of the death of its friend, founder King Yiannis. 
 
-- **Six Great Families:** The founding noble families of the country, who provided the support that King Yiannis needed to establish it. Within the Great Families, the Baschets, Sattaris, and Kamaras are known as the Three Noble Families; the Morgans, Farzans, and Duvals are known as the Three Dark Families.
+- **Six Noble Families:** The founding noble families of the country, who provided the support that King Yiannis needed to establish it. Within the Great Families, the Baschets, Sattaris, and Kamaras are known as the Three Great Families; the Morgans, Farzans, and Duvals are known as the Three Dark Families.
 - **Dragon Shrine:** A pseudo-religious force devoted to the veneration of the Great Dragon. Overseen by the Saintess. It provides healing services, food for the hungry, and a limited amount of shelter for wandering vagabonds and those in need. 
 - **Atmospheric Chancery:** The government body responsible for overseeing Iyiria's weather rituals and regulations. It is a constituent member of the International Weather Association. 
 - **Ministry of Security and Investigation:** Responsible for criminal activity. 

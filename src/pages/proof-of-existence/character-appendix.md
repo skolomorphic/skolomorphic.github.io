@@ -16,7 +16,7 @@ This page contains spoilers up to the most recent chapter.
 
 **Bakhta Burzinski:** The school librarian. No-nonsense, but never one to look down on one’s pursuit of knowledge, wherever they might be in their journey. She has dark skin and curly gray hair, and likes floral patterns. 
 
-**Crescent Sun:** The mysterious principal of Nithemoore Academy. Powerful enough that figures like Sacha and Cyprian Duval must respect her.
+**Crescent Sun:** The mysterious principal of Nithemoore Academy. The Dragon of Sorrow's human disguise. 
 
 **Cynara Duval:** Acacius’ younger sister. Similar to Acacius, she has sharp amber eyes, but keeps her rosy locks in large twin braids. A self-proclaimed genius, and an early admit into the Academy. She has a bad relationship with Acacius for unknown reasons, and is in a faction opposed to the three Great Families.
 - Uses the sword. 
@@ -39,9 +39,9 @@ This page contains spoilers up to the most recent chapter.
 
 **Graves:** The Duval family butler and Cyprian’s right hand man. A dignified and elegant man with pale skin and salt-and-pepper hair. Though he is respectful and friendly to the members of the Duval family, he seems to have a disregard for other peoples’ lives. 
 
-**Javier Baschet:** A refined young man with long green hair tied back in a ponytail, with a white waistcoat and glasses. Co-president of the Fellowship of the Silver Wing and the prospective Treasurer for the Student Council. A member of the three Great Families.
-
 **Isul:** A priest who wears a hooded cloak and carries a dark lantern. He has dark skin and curly black hair worn in two-strand twists. A self-professed adherent of both the Signifier and the Secret-Keeper, he is friendly but mysterious, and more than a little suspicious. 
+
+**Javier Baschet:** A refined young man with long green hair tied back in a ponytail, with a white waistcoat and glasses. Co-president of the Fellowship of the Silver Wing and the prospective Treasurer for the Student Council. A member of the three Great Families.
 
 **Jeong Eunseok:** Our main character’s original name. 
 
@@ -49,6 +49,8 @@ This page contains spoilers up to the most recent chapter.
 - Leveraging an unknown "contract," she can establish stationary domains in which her rules are akin to the natural laws of the world; for example, "No physical harm is allowed in this domain." 
 - Known titles:
   - `[Restrained Architect of Unconscious Law]`. This title qualified her to act as a judge in an Inquisition ritual. 
+
+**Kostelius:** Thais and Thunder's grandfather. The head of the Pearl Singer Clan of the Anthemoessians. A skilled storyteller and keeper of their traditions. 
 
 **Linden:** Acacius' older half-brother. A red-haired young man talented with aura and the sword. He ran away from the Duval family and found protection with the Morgans. Close with Xander and Cynara, but hates Acacius for the death of their older brother. 
 - Uses the sword. 
@@ -70,6 +72,8 @@ This page contains spoilers up to the most recent chapter.
 **M:** Zaire's mysterious and antisocial teacher. Apparently, in the past, Acacius was the one who sent Zaire to meet M. According to one of Acacius' visions, M is a possible major player in causing an apocalyptic event. 
 - Can affect anyone who has ever seen or received a "sign" from them.
 
+**Maris:** Thais and Thunder's grandmother. A "mind worker" and skilled ritualist. 
+
 **Mehran Sattari:** Acacius’ classmate. Has some leadership skills, but not enough confidence. He usually wears a headband, vest, sash, and loose trousers. A member of the three Great Families.
 
 **Nastaran Farzan:** A sociable young woman with mercantile leanings. She has a long, dark braid, hazel eyes, and a confident smile. She is in a faction opposed to the three Great Families.
@@ -84,12 +88,20 @@ This page contains spoilers up to the most recent chapter.
 
 **Rhoswen:** Acacius’ classmate. A tall girl with long, auburn hair and dark eyes. Known as the "Tamlane," she is a skilled archer with a strong affinity for the Unseelie Court and the Wild Hunt.
 
+**Roshanara Farzan:** The reclusive matriarch of the Farzan family. 
+
 **Roxana:** A lavender-haired girl with downturned eyes and a propensity for being fake. She is a priestess of the Dragon Shrine with great skill in healing and a notable knowledge of the world.
 
 **Sacha Reviance (Sashenka):** Luka’s teacher, and a powerful personage. A fair woman with long, pale hair, and prone to making people uncomfortable for her own amusement. Though they share the same last name, she is not related to Luka by blood. 
 - Has the ability to warp someone's perception of "good" and "bad." 
 
+**Sepehr Farzan:** The Patriarch of the Farzan family. 
+
 **Thais:** A bartender with light skin and a wild mane of blond hair. She is Etienne’s friend. 
+
+**Threnody:** Thais and Thunder's mother. An elegant woman with long, dark hair and dark feathered garments. She is a skilled dancer and works as a performance artist; she is also Thunder's teacher in cormorant fishing. 
+
+**Thunder:** Thais' younger half-brother. A cormarant fisher, otter shapeshifter, and flute player who is proficient in the harmonic flow frame and sailing in his skiff. 
 
 **Verica (Veric):** A quiet girl who wears a male school uniform. She has pale skin, freckles, and long silver-blue hair combed back and tied in a ponytail. Best friends with Luka. Deeply connected to the Dragon Shrine.
 - **World Proof:** `[Scales of Talent Caught Between Paths]`. By giving up the power contained in a lifestyle title, she can redistribute her talent. 
@@ -104,3 +116,5 @@ This page contains spoilers up to the most recent chapter.
 **Yugrazal Kamara:** An indifferent young woman with dark skin and braided hair tied back in a scarf. Co-president of the Fellowship of the Silver Wing and the prospective President of the Student Council. A member of the three Great Families. 
 
 **Zaire:** Acacius’ friend. An outgoing boy with short hair, light brown skin, and freckles. Has a strong interest in biology and ecology, with a particular focus on insect and reptile care. He is also tech-savvy.
+
+**Zephyr:** Thais' deceased father, skilled in biology and toxicology. 

@@ -27,7 +27,7 @@
 // https://docs.google.com/spreadsheets/d/1ilu21Sz6bPvk9ozOfAecE9D34lXxPGjQapoF5vXz91Y/edit?resourcekey&gid=1081015777#gid=1081015777 <=sheet 1 
 // https://docs.google.com/spreadsheets/d/1ilu21Sz6bPvk9ozOfAecE9D34lXxPGjQapoF5vXz91Y/edit?resourcekey&gid=1144937638#gid=1144937638 <- sheet2 
 // The values in this section are REQUIRED for the widget to work! Keep them in quotes!
-const s_stylePath = '/comment-widget.css';
+const s_stylePath = '/comment-widget.css?v=1';
 const s_formId = '1FAIpQLSc8QeiD2bHTcLlRPSvlsMep-dorfdUE_WjHx9uYX9VFCbKXdA';
 const s_nameId = '2037385180';
 const s_websiteId = '697624275';

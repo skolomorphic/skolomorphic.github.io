@@ -78,6 +78,10 @@
     border: 1px solid var(--accent-contrast-dark);
 }
 
+#c_container {
+    word-break: break-word;
+}
+
 /* Input section */
 #c_inputDiv {
     margin-bottom: 15px;
@@ -157,7 +161,6 @@
     padding: 10px;
     font-family: Verdana;
     font-size: 14px;
-    text-align: justify;
 }
 
 /* Pagination */

@@ -16,6 +16,8 @@ This page contains spoilers up to the most recent chapter.
 
 **Bakhta Burzinski:** The school librarian. No-nonsense, but never one to look down on one’s pursuit of knowledge, wherever they might be in their journey. She has dark skin and curly gray hair, and likes floral patterns. 
 
+**Corisande:** The current white-haired Saintess of the Dragon Shrine. Courteous, reserved, and a staunch believer in maintaining the independence of the Shrine. Has a place on the Council of Myths.
+
 **Crescent Sun:** The mysterious principal of Nithemoore Academy. The Dragon of Sorrow's human disguise. 
 
 **Cynara Duval:** Acacius’ younger sister. Similar to Acacius, she has sharp amber eyes, but keeps her rosy locks in large twin braids. A self-proclaimed genius, and an early admit into the Academy. She has a bad relationship with Acacius for unknown reasons, and is in a faction opposed to the three Great Families.
@@ -92,6 +94,8 @@ This page contains spoilers up to the most recent chapter.
 
 **Roxana:** A lavender-haired girl with downturned eyes and a propensity for being fake. She is a priestess of the Dragon Shrine with great skill in healing and a notable knowledge of the world.
 
+**Ryuuzaki Ryuusei:** Family name Ryuuzaki, given name Ryuusei. The `[Sword Saint]` who has a special connection with the Saintess Corisande. He is the first guest elder of the United Murim Academy.
+
 **Sacha Reviance (Sashenka):** Luka’s teacher, and a powerful personage. A fair woman with long, pale hair, and prone to making people uncomfortable for her own amusement. Though they share the same last name, she is not related to Luka by blood. 
 - Has the ability to warp someone's perception of "good" and "bad." 
 
@@ -112,6 +116,8 @@ This page contains spoilers up to the most recent chapter.
   - `[Light of Guarded Hearts]`: When someone whose trust is difficult to earn places their trust in her, she can imitate one of their titles to use. This, of course, requires that person to trust her with the name and knowledge of their title. 
 
 **Xander Morgan:** Acacius’ classmate. A proud and combative young man with dark blue hair and a sharp military style. His Morgan family seems to deal with military matters to the North. He is in a faction opposed to the three Great Families.
+
+**Xiomar Humayun, née Yadamsüren:** The Myth-level leader of the Atmospheric Chancery. Her partner was killed by the aristocracy.
 
 **Yugrazal Kamara:** An indifferent young woman with dark skin and braided hair tied back in a scarf. Co-president of the Fellowship of the Silver Wing and the prospective President of the Student Council. A member of the three Great Families. 
 
